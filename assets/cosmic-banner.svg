@@ -1,0 +1,528 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Animated Cosmic Octocat Galaxy Banner">
+  <defs>
+    <!-- Deep Space Background -->
+    <radialGradient id="bgGrad" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#1a1f5c"/>
+      <stop offset="35%" stop-color="#0d1138"/>
+      <stop offset="72%" stop-color="#05071b"/>
+      <stop offset="100%" stop-color="#02030d"/>
+    </radialGradient>
+
+    <!-- Galaxy Core & Nebula Glows -->
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3c4" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#fbbf77" stop-opacity="0.72"/>
+      <stop offset="56%" stop-color="#e879f9" stop-opacity="0.32"/>
+      <stop offset="82%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#05071b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="outerNebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.16"/>
+      <stop offset="82%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#02030d" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="armCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="armMagenta" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="armGold" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fb923c" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Octocat Colors -->
+    <radialGradient id="octoBodyGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="55%" stop-color="#171a4a"/>
+      <stop offset="100%" stop-color="#0a0c29"/>
+    </radialGradient>
+
+    <linearGradient id="octoAuraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="octoFaceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="60%" stop-color="#cbd5ff"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+
+    <linearGradient id="cursorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+
+    <!-- Astronaut Helmet Glass -->
+    <radialGradient id="helmetGlass" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#7dd3fc" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a5f3fc" stop-opacity="0.65"/>
+    </radialGradient>
+
+    <!-- Blue Planet -->
+    <radialGradient id="bluePlanetGrad" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="28%" stop-color="#2563eb"/>
+      <stop offset="68%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#060c24"/>
+    </radialGradient>
+
+    <!-- Saturn Planet -->
+    <linearGradient id="saturnGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="28%" stop-color="#fbbf24"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="80%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#3b1706"/>
+    </linearGradient>
+
+    <linearGradient id="saturnRingGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.35"/>
+      <stop offset="25%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.6"/>
+      <stop offset="75%" stop-color="#fef3c7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Typography Gradients -->
+    <linearGradient id="textGradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="52%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#f0abfc"/>
+    </linearGradient>
+
+    <linearGradient id="textGradRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+
+    <!-- Comet Trail -->
+    <linearGradient id="cometTrail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#7dd3fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glowSoft" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowWide" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="octoGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#38bdf8" flood-opacity="0.85"/>
+    </filter>
+
+    <filter id="starSparkleGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Reusable 4-Point Sparkle -->
+    <path id="sparkle4" d="M 0,-10 Q 1.3,-1.3 10,0 Q 1.3,1.3 0,10 Q -1.3,1.3 -10,0 Q -1.3,-1.3 0,-10 Z"/>
+
+    <!-- Reusable Mini Astronaut Octocat -->
+    <g id="astroCat">
+      <!-- Suit Body -->
+      <path d="M -8,10 C -11,16 -12,24 -7,26 C -4,27 -3,23 -2,20 L 2,20 C 3,23 5,27 8,25 C 12,23 11,15 8,10 Z" fill="#1e245e" stroke="#60a5fa" stroke-width="1.2"/>
+      <!-- Little waving arms -->
+      <path d="M -8,13 C -15,10 -18,6 -16,3 C -14,1 -11,5 -8,10" fill="#1e245e" stroke="#60a5fa" stroke-width="1.1"/>
+      <path d="M 8,13 C 14,15 18,12 17,9 C 16,6 11,9 8,11" fill="#1e245e" stroke="#60a5fa" stroke-width="1.1"/>
+      <!-- Cat Head Silhouette -->
+      <path d="M -12,0 C -13,-8 -11,-15 -7,-16 L -4,-11 C -1,-12 1,-12 4,-11 L 7,-16 C 11,-15 13,-8 12,0 C 12,8 7,12 0,12 C -7,12 -12,8 -12,0 Z" fill="#1e1b4b" stroke="#7dd3fc" stroke-width="1.2"/>
+      <!-- Inner Face -->
+      <ellipse cx="0" cy="2" rx="8.5" ry="6.2" fill="url(#octoFaceGrad)"/>
+      <!-- Eyes & Smile -->
+      <ellipse cx="-3.3" cy="1.5" rx="1.5" ry="2" fill="#1e1b4b"/>
+      <circle cx="-3.7" cy="0.8" r="0.55" fill="#ffffff"/>
+      <ellipse cx="3.3" cy="1.5" rx="1.5" ry="2" fill="#1e1b4b"/>
+      <circle cx="2.9" cy="0.8" r="0.55" fill="#ffffff"/>
+      <path d="M -2,4.4 Q 0,6.2 2,4.4" fill="none" stroke="#1e1b4b" stroke-width="1.1" stroke-linecap="round"/>
+      <!-- Glass Space Helmet -->
+      <circle cx="0" cy="-1" r="17.5" fill="url(#helmetGlass)" stroke="#a5f3fc" stroke-width="1.5"/>
+      <path d="M -11,-10 A 13,13 0 0,1 3,-14" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+    </g>
+
+    <!-- Clip for Rounded Banner Card -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="520" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .twinkle-a { animation: twinkle 2.8s ease-in-out infinite; }
+    .twinkle-b { animation: twinkle 3.9s ease-in-out infinite 0.9s; }
+    .twinkle-c { animation: twinkle 4.7s ease-in-out infinite 1.8s; }
+    .sparkle-pulse { animation: pulseSpark 3.2s ease-in-out infinite; }
+    .octo-float { animation: octoHover 4.4s ease-in-out infinite; }
+    .eye-blink { transform-box: fill-box; transform-origin: center; animation: blinkEye 5s ease-in-out infinite; }
+    .cursor-wave { transform-box: fill-box; transform-origin: 70% 85%; animation: waveHand 3.4s ease-in-out infinite; }
+    .planet-bob-a { animation: bobSlow 6s ease-in-out infinite; }
+    .planet-bob-b { animation: bobSlow 7s ease-in-out infinite 1.2s; }
+    .astro-1 { animation: astroFloatA 5.4s ease-in-out infinite; }
+    .astro-2 { animation: astroFloatB 6.2s ease-in-out infinite 0.7s; }
+    .astro-3 { animation: astroFloatC 4.8s ease-in-out infinite 1.4s; }
+    .nebula-breathe { animation: breathe 6.5s ease-in-out infinite; }
+    .shoot-1 { animation: shootStarA 8s linear infinite; }
+    .shoot-2 { animation: shootStarB 11.5s linear infinite 3.5s; }
+
+    .title-main {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: 1.4px;
+    }
+    .title-sub {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 500;
+      font-size: 16.5px;
+      letter-spacing: 0.4px;
+      fill: #cbd5e1;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulseSpark {
+      0%, 100% { opacity: 0.55; transform: scale(0.86); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes octoHover {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes blinkEye {
+      0%, 44%, 50%, 100% { transform: scaleY(1); }
+      47% { transform: scaleY(0.12); }
+    }
+    @keyframes waveHand {
+      0%, 100% { transform: rotate(0deg) translate(0px, 0px); }
+      50% { transform: rotate(-6deg) translate(-2px, -3px); }
+    }
+    @keyframes bobSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes astroFloatA {
+      0%, 100% { transform: translate(0px, 0px) rotate(-8deg); }
+      50% { transform: translate(5px, -9px) rotate(-2deg); }
+    }
+    @keyframes astroFloatB {
+      0%, 100% { transform: translate(0px, 0px) rotate(10deg); }
+      50% { transform: translate(-6px, -8px) rotate(4deg); }
+    }
+    @keyframes astroFloatC {
+      0%, 100% { transform: translate(0px, 0px) rotate(16deg); }
+      50% { transform: translate(7px, -6px) rotate(10deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    @keyframes shootStarA {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      6% { opacity: 1; }
+      18% { transform: translate(240px, 85px); opacity: 0; }
+      100% { transform: translate(240px, 85px); opacity: 0; }
+    }
+    @keyframes shootStarB {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      5% { opacity: 0.9; }
+      16% { transform: translate(-220px, 95px); opacity: 0; }
+      100% { transform: translate(-220px, 95px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- 1. Deep Space Background -->
+    <rect width="960" height="520" fill="url(#bgGrad)"/>
+
+    <!-- Ambient Outer Nebula -->
+    <ellipse cx="480" cy="235" rx="440" ry="200" fill="url(#outerNebula)" class="nebula-breathe"/>
+
+    <!-- 2. Background Starfield -->
+    <g fill="#ffffff">
+      <circle cx="52" cy="44" r="1.3" class="twinkle-a"/>
+      <circle cx="118" cy="92" r="1.7" class="twinkle-b"/>
+      <circle cx="164" cy="34" r="1.1" class="twinkle-c"/>
+      <circle cx="242" cy="60" r="1.4" class="twinkle-a"/>
+      <circle cx="310" cy="28" r="1.2" class="twinkle-b"/>
+      <circle cx="378" cy="72" r="1.5" class="twinkle-c"/>
+      <circle cx="575" cy="42" r="1.4" class="twinkle-a"/>
+      <circle cx="648" cy="24" r="1.8" class="twinkle-b"/>
+      <circle cx="715" cy="58" r="1.2" class="twinkle-c"/>
+      <circle cx="835" cy="40" r="1.6" class="twinkle-a"/>
+      <circle cx="912" cy="88" r="1.3" class="twinkle-b"/>
+      <circle cx="44" cy="176" r="1.5" class="twinkle-c"/>
+      <circle cx="88" cy="260" r="1.1" class="twinkle-a"/>
+      <circle cx="56" cy="356" r="1.8" class="twinkle-b"/>
+      <circle cx="122" cy="410" r="1.4" class="twinkle-c"/>
+      <circle cx="204" cy="396" r="1.2" class="twinkle-a"/>
+      <circle cx="884" cy="195" r="1.5" class="twinkle-b"/>
+      <circle cx="924" cy="280" r="1.2" class="twinkle-c"/>
+      <circle cx="868" cy="382" r="1.7" class="twinkle-a"/>
+      <circle cx="915" cy="435" r="1.3" class="twinkle-b"/>
+      <circle cx="412" cy="412" r="1.4" class="twinkle-c"/>
+      <circle cx="536" cy="404" r="1.3" class="twinkle-a"/>
+      <circle cx="330" cy="388" r="1.5" class="twinkle-b"/>
+      <circle cx="628" cy="396" r="1.4" class="twinkle-c"/>
+    </g>
+
+    <!-- Shooting Stars -->
+    <g class="shoot-1">
+      <line x1="90" y1="55" x2="155" y2="78" stroke="url(#cometTrail)" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="155" cy="78" r="2.2" fill="#ffffff" filter="url(#starSparkleGlow)"/>
+    </g>
+    <g class="shoot-2">
+      <line x1="870" y1="90" x2="810" y2="116" stroke="url(#cometTrail)" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="810" cy="116" r="2" fill="#fef08a" filter="url(#starSparkleGlow)"/>
+    </g>
+
+    <!-- 3. Tilted Swirling Spiral Galaxy (Perspective via outer scale(1, 0.41)) -->
+    <g transform="translate(480, 232) rotate(-4) scale(1, 0.41)">
+      <!-- Glowing Warm Core -->
+      <circle cx="0" cy="0" r="195" fill="url(#coreGlow)" class="nebula-breathe"/>
+
+      <!-- Outer Slow Rotating Spiral Layer -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="44s" repeatCount="indefinite"/>
+
+        <!-- Sweeping Spiral Rings & Arms -->
+        <circle cx="0" cy="0" r="375" fill="none" stroke="url(#armCyan)" stroke-width="18" stroke-dasharray="460 170 290 190" stroke-linecap="round" opacity="0.28" filter="url(#glowWide)"/>
+        <circle cx="0" cy="0" r="350" fill="none" stroke="url(#armMagenta)" stroke-width="11" stroke-dasharray="380 140 310 150" stroke-linecap="round" opacity="0.58" filter="url(#glowSoft)"/>
+        <circle cx="0" cy="0" r="315" fill="none" stroke="url(#armCyan)" stroke-width="9" stroke-dasharray="340 110 260 140" stroke-linecap="round" opacity="0.72" filter="url(#glowSoft)"/>
+        <circle cx="0" cy="0" r="280" fill="none" stroke="#a855f7" stroke-width="14" stroke-dasharray="260 190 220 180" stroke-linecap="round" opacity="0.34" filter="url(#glowWide)"/>
+        <circle cx="0" cy="0" r="250" fill="none" stroke="url(#armMagenta)" stroke-width="8" stroke-dasharray="300 90 240 110" stroke-linecap="round" opacity="0.76"/>
+        <circle cx="0" cy="0" r="215" fill="none" stroke="url(#armCyan)" stroke-width="10" stroke-dasharray="220 80 190 95" stroke-linecap="round" opacity="0.82" filter="url(#glowSoft)"/>
+
+        <!-- Spiral Logarithmic Arcs -->
+        <path d="M 85,0 C 120,-175 310,-255 390,-95" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round" opacity="0.72" filter="url(#glowSoft)"/>
+        <path d="M -85,0 C -120,175 -310,255 -390,95" fill="none" stroke="#f472b6" stroke-width="7" stroke-linecap="round" opacity="0.72" filter="url(#glowSoft)"/>
+        <path d="M 0,95 C 185,120 295,275 130,365" fill="none" stroke="#c084fc" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+        <path d="M 0,-95 C -185,-120 -295,-275 -130,-365" fill="none" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+
+        <!-- Orbiting Galaxy Dust & Star Clusters -->
+        <g fill="#ffffff">
+          <circle cx="345" cy="40" r="3.4" opacity="0.9"/>
+          <circle cx="-352" cy="-36" r="3.2" opacity="0.85"/>
+          <circle cx="255" cy="-235" r="3" fill="#7dd3fc"/>
+          <circle cx="-265" cy="225" r="3" fill="#f9a8d4"/>
+          <circle cx="145" cy="315" r="2.8" fill="#fde68a"/>
+          <circle cx="-150" cy="-310" r="2.8" fill="#a5b4fc"/>
+          <circle cx="290" cy="145" r="2.4" opacity="0.8"/>
+          <circle cx="-285" cy="-155" r="2.4" opacity="0.8"/>
+          <circle cx="65" cy="-365" r="2.8" fill="#67e8f9"/>
+          <circle cx="-70" cy="365" r="2.8" fill="#f472b6"/>
+        </g>
+      </g>
+
+      <!-- Inner Faster Swirling Core Layer -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="22s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="180" fill="none" stroke="url(#armGold)" stroke-width="9" stroke-dasharray="210 75 170 85" stroke-linecap="round" opacity="0.85" filter="url(#glowSoft)"/>
+        <circle cx="0" cy="0" r="145" fill="none" stroke="#fde68a" stroke-width="6.5" stroke-dasharray="165 55 140 65" stroke-linecap="round" opacity="0.9"/>
+        <circle cx="0" cy="0" r="110" fill="none" stroke="#fb923c" stroke-width="8" stroke-dasharray="130 45 120 55" stroke-linecap="round" opacity="0.72" filter="url(#glowSoft)"/>
+        <circle cx="168" cy="-42" r="3.2" fill="#fef08a"/>
+        <circle cx="-162" cy="48" r="3.2" fill="#7dd3fc"/>
+        <circle cx="44" cy="140" r="2.8" fill="#ffffff"/>
+        <circle cx="-48" cy="-142" r="2.8" fill="#f9a8d4"/>
+      </g>
+    </g>
+
+    <!-- 4. Sparkle Stars Around the Galaxy -->
+    <g filter="url(#starSparkleGlow)">
+      <use href="#sparkle4" transform="translate(110, 128) scale(0.95)" fill="#7dd3fc" class="twinkle-a"/>
+      <use href="#sparkle4" transform="translate(334, 96) scale(0.85)" fill="#fef08a" class="twinkle-b"/>
+      <use href="#sparkle4" transform="translate(646, 86) scale(0.9)" fill="#f9a8d4" class="twinkle-c"/>
+      <use href="#sparkle4" transform="translate(860, 134) scale(0.8)" fill="#7dd3fc" class="twinkle-a"/>
+      <use href="#sparkle4" transform="translate(272, 234) scale(1.0)" fill="#fef08a" class="twinkle-b"/>
+      <use href="#sparkle4" transform="translate(718, 224) scale(1.05)" fill="#fef08a" class="twinkle-c"/>
+      <use href="#sparkle4" transform="translate(185, 294) scale(0.75)" fill="#ffffff" class="twinkle-a"/>
+      <use href="#sparkle4" transform="translate(812, 292) scale(0.85)" fill="#f9a8d4" class="twinkle-b"/>
+      <use href="#sparkle4" transform="translate(352, 344) scale(0.85)" fill="#fef08a" class="twinkle-c"/>
+      <use href="#sparkle4" transform="translate(612, 355) scale(0.7)" fill="#7dd3fc" class="twinkle-a"/>
+    </g>
+
+    <!-- 5. Centerpiece Cosmic Octocat -->
+    <g class="octo-float" transform="translate(480, 185)">
+      <!-- Subtle Aura Behind Octocat -->
+      <ellipse cx="0" cy="-12" rx="92" ry="86" fill="#38bdf8" opacity="0.16" filter="url(#glowWide)"/>
+
+      <!-- Tentacles & Body Base -->
+      <g filter="url(#octoGlow)">
+        <path d="M -38,44 C -44,68 -42,88 -28,94 C -16,99 -10,82 -10,70 L 10,70 C 10,82 16,99 28,94 C 42,88 44,68 38,44 Z"
+              fill="url(#octoBodyGrad)" stroke="url(#octoAuraGrad)" stroke-width="2.6" stroke-linejoin="round"/>
+        <!-- Right subtle tentacle -->
+        <path d="M 32,62 C 50,74 66,68 72,56 C 74,50 67,48 62,53 C 56,59 46,60 36,52"
+              fill="url(#octoBodyGrad)" stroke="#60a5fa" stroke-width="2.3" stroke-linecap="round"/>
+      </g>
+
+      <!-- Left Waving Tentacle Holding Glowing Cursor -->
+      <g class="cursor-wave">
+        <path d="M -34,58 C -56,66 -76,56 -88,36 C -92,29 -83,24 -78,31 C -68,46 -52,52 -36,46 Z"
+              fill="url(#octoBodyGrad)" stroke="#7dd3fc" stroke-width="2.4" stroke-linejoin="round"/>
+        <!-- Tiny sucker dots on tentacle -->
+        <circle cx="-72" cy="46" r="1.8" fill="#a5f3fc" opacity="0.8"/>
+        <circle cx="-62" cy="51" r="1.8" fill="#a5f3fc" opacity="0.8"/>
+        <circle cx="-51" cy="53" r="1.8" fill="#a5f3fc" opacity="0.8"/>
+        <!-- Mouse Pointer Cursor -->
+        <g transform="translate(-95, 4) rotate(-14)" filter="url(#glowSoft)">
+          <polygon points="0,0 0,26 7,20 13,30 17,28 11,18 20,18" fill="url(#cursorGrad)" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round"/>
+        </g>
+      </g>
+
+      <!-- Octocat Head & Ears -->
+      <g filter="url(#octoGlow)">
+        <path d="M -68,-10 C -72,-32 -66,-56 -58,-80 C -55,-87 -43,-83 -26,-68 C -10,-72 10,-72 26,-68 C 43,-83 55,-87 58,-80 C 66,-56 72,-32 68,-10 C 66,28 38,48 0,48 C -38,48 -66,28 -68,-10 Z"
+              fill="url(#octoBodyGrad)" stroke="url(#octoAuraGrad)" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Tiny Cosmic Stars Inside Octocat Head -->
+      <g fill="#e0f2fe" opacity="0.85">
+        <circle cx="-46" cy="-56" r="1.4"/>
+        <circle cx="-24" cy="-52" r="1.1"/>
+        <circle cx="38" cy="-62" r="1.5"/>
+        <circle cx="52" cy="-38" r="1.2"/>
+        <circle cx="-52" cy="-24" r="1.3"/>
+        <circle cx="10" cy="-56" r="1.1"/>
+        <circle cx="-8" cy="-48" r="1.6" fill="#7dd3fc"/>
+        <circle cx="28" cy="-48" r="1.2"/>
+      </g>
+
+      <!-- Inner Face Mask -->
+      <ellipse cx="0" cy="4" rx="46" ry="33" fill="url(#octoFaceGrad)"/>
+
+      <!-- Left Eye (with natural blink) -->
+      <g class="eye-blink">
+        <ellipse cx="-18" cy="1" rx="9" ry="12.5" fill="#1e1b4b"/>
+        <ellipse cx="-19.5" cy="-2.5" rx="3.5" ry="5" fill="#ffffff"/>
+        <circle cx="-15" cy="5.5" r="1.6" fill="#a5b4fc" opacity="0.8"/>
+      </g>
+
+      <!-- Right Eye (Cute Wink!) -->
+      <path d="M 9,3 Q 19,-7 29,3" fill="none" stroke="#1e1b4b" stroke-width="3.6" stroke-linecap="round"/>
+
+      <!-- Cute Smile -->
+      <path d="M -9,16 Q 0,24 9,16" fill="none" stroke="#1e1b4b" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Whiskers -->
+      <g stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" opacity="0.88">
+        <path d="M -42,-1 Q -68,-6 -88,-2"/>
+        <path d="M -43,7 Q -68,7 -86,12"/>
+        <path d="M 42,-1 Q 68,-6 88,-2"/>
+        <path d="M 43,7 Q 68,7 86,12"/>
+      </g>
+    </g>
+
+    <!-- 6. Three Orbiting Astronaut Octocats -->
+    <!-- Top-Left Astronaut Cat -->
+    <g transform="translate(232, 114)">
+      <g class="astro-1">
+        <use href="#astroCat" transform="scale(1.08)"/>
+      </g>
+    </g>
+
+    <!-- Top-Right Astronaut Cat -->
+    <g transform="translate(766, 76)">
+      <g class="astro-2">
+        <use href="#astroCat" transform="scale(1.14)"/>
+      </g>
+    </g>
+
+    <!-- Lower-Right Zooming Astronaut Cat + Comet Trail -->
+    <g transform="translate(625, 290)">
+      <g class="astro-3">
+        <path d="M -52,22 Q -26,18 -6,6" fill="none" stroke="url(#cometTrail)" stroke-width="5" stroke-linecap="round" filter="url(#glowSoft)"/>
+        <use href="#astroCat" transform="scale(0.95)"/>
+      </g>
+    </g>
+
+    <!-- 7. Planets -->
+    <!-- Bottom-Left Blue Planet -->
+    <g transform="translate(262, 310)">
+      <g class="planet-bob-a">
+        <circle cx="0" cy="0" r="37" fill="#38bdf8" opacity="0.24" filter="url(#glowSoft)"/>
+        <circle cx="0" cy="0" r="33" fill="url(#bluePlanetGrad)"/>
+        <!-- Subtle Cloud / Crater Texture -->
+        <path d="M -22,-8 Q -6,-18 14,-10" fill="none" stroke="#93c5fd" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+        <path d="M -18,10 Q 2,18 20,6" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" opacity="0.28"/>
+        <circle cx="-11" cy="-12" r="5" fill="#93c5fd" opacity="0.16"/>
+        <circle cx="0" cy="0" r="33" fill="none" stroke="#7dd3fc" stroke-width="1.2" opacity="0.55"/>
+      </g>
+    </g>
+
+    <!-- Bottom-Right Golden Ringed Saturn Planet -->
+    <g transform="translate(716, 336)">
+      <g class="planet-bob-b" transform="rotate(-18)">
+        <!-- Back Half of Rings -->
+        <path d="M -64,0 A 64,17 0 0,1 64,0" fill="none" stroke="url(#saturnRingGrad)" stroke-width="8" opacity="0.72"/>
+        <path d="M -53,0 A 53,13 0 0,1 53,0" fill="none" stroke="#fef08a" stroke-width="2.5" opacity="0.65"/>
+
+        <!-- Planet Sphere -->
+        <circle cx="0" cy="0" r="33" fill="#f59e0b" opacity="0.2" filter="url(#glowSoft)"/>
+        <circle cx="0" cy="0" r="30" fill="url(#saturnGrad)"/>
+        <!-- Atmospheric Bands -->
+        <path d="M -27,-7 Q 0,-2 27,-7" fill="none" stroke="#fef08a" stroke-width="3" opacity="0.38"/>
+        <path d="M -29,4 Q 0,9 29,4" fill="none" stroke="#92400e" stroke-width="2.8" opacity="0.35"/>
+        <path d="M -22,14 Q 0,18 22,14" fill="none" stroke="#fde68a" stroke-width="2" opacity="0.28"/>
+
+        <!-- Front Half of Rings -->
+        <path d="M -64,0 A 64,17 0 0,0 64,0" fill="none" stroke="url(#saturnRingGrad)" stroke-width="8.5" opacity="0.95"/>
+        <path d="M -53,0 A 53,13 0 0,0 53,0" fill="none" stroke="#fef9c3" stroke-width="2.4" opacity="0.82"/>
+      </g>
+    </g>
+
+    <!-- 8. Bottom UI Footer Matching Uploaded Image -->
+    <g transform="translate(0, 444)">
+      <!-- Subtle Cosmic Divider Line -->
+      <line x1="65" y1="-16" x2="895" y2="-16" stroke="url(#armCyan)" stroke-width="1" opacity="0.25"/>
+
+      <!-- Left Column -->
+      <text x="255" y="18" text-anchor="middle" class="title-main" fill="url(#textGradLeft)">EXPLORING THE COSMOS</text>
+      <text x="255" y="45" text-anchor="middle" class="title-sub">GitHub Stars</text>
+
+      <!-- Center Sparkle Divider -->
+      <g transform="translate(480, 20)" filter="url(#starSparkleGlow)">
+        <use href="#sparkle4" transform="scale(1.25)" fill="#e0e7ff" class="sparkle-pulse"/>
+      </g>
+
+      <!-- Right Column -->
+      <text x="705" y="18" text-anchor="middle" class="title-main" fill="url(#textGradRight)">BUILDING THE FUTURE</text>
+      <text x="705" y="45" text-anchor="middle" class="title-sub">Open Source</text>
+    </g>
+
+    <!-- Subtle Outer Cosmic Frame -->
+    <rect x="1.5" y="1.5" width="957" height="517" rx="17" fill="none" stroke="url(#armCyan)" stroke-width="1.5" opacity="0.32"/>
+  </g>
+</svg>
