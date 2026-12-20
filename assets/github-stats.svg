@@ -235,7 +235,7 @@
         <ellipse cx="0" cy="0" rx="20" ry="6" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.55" transform="rotate(-18)"/>
       </g>
       <text x="20" y="32" class="f-label">REPOSITORIES</text>
-      <text x="20" y="76" class="f-num">1</text>
+      <text x="20" y="76" class="f-num">2</text>
       <text x="20" y="98" class="f-hint">Public cosmic worlds</text>
     </g>
 
@@ -248,7 +248,7 @@
         <circle cx="0" cy="0" r="3" fill="#ffffff"/>
       </g>
       <text x="20" y="32" class="f-label">CONTRIBUTIONS</text>
-      <text x="20" y="76" class="f-num">4</text>
+      <text x="20" y="76" class="f-num">6</text>
       <text x="20" y="98" class="f-hint">Commits &amp; activity (1y)</text>
     </g>
 
@@ -279,11 +279,17 @@
       </defs>
       <rect x="20" y="44" width="394" height="11" rx="5.5" fill="#1e293b"/>
       <g clip-path="url(#langBarClip)">
-        <rect x="20" y="44" width="394" height="11" fill="#38bdf8"/>
+        <rect x="20" y="44" width="264" height="11" fill="#38bdf8"/>
+      <rect x="284" y="44" width="75" height="11" fill="#f472b6"/>
+      <rect x="359" y="44" width="55" height="11" fill="#fde68a"/>
       </g>
       
       <circle cx="25" cy="76" r="4.2" fill="#38bdf8"/>
-      <text x="34" y="80" class="f-hint" fill="#e2e8f0">JavaScript 100%</text>
+      <text x="34" y="80" class="f-hint" fill="#e2e8f0">JavaScript 67%</text>
+      <circle cx="124" cy="76" r="4.2" fill="#f472b6"/>
+      <text x="133" y="80" class="f-hint" fill="#e2e8f0">CSS 19%</text>
+      <circle cx="223" cy="76" r="4.2" fill="#fde68a"/>
+      <text x="232" y="80" class="f-hint" fill="#e2e8f0">HTML 14%</text>
     
     </g>
 
@@ -309,7 +315,7 @@
       <g transform="translate(292, 44)">
         <rect x="0" y="0" width="124" height="42" rx="9" fill="#171e4b" fill-opacity="0.75" stroke="#f472b6" stroke-opacity="0.4"/>
         <text x="12" y="17" class="f-hint">Last Synced</text>
-        <text x="12" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f9a8d4">Dec 19, 2026</text>
+        <text x="12" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f9a8d4">Dec 20, 2026</text>
       </g>
     </g>
 
